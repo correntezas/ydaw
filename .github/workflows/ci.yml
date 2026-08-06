@@ -22,11 +22,6 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Install Rust toolchain
-        uses: taiki-e/install-action@rustc-codegen-cranelift
-        with:
-          toolchain: ${{ matrix.rust }}
-
-      - name: Install Rustup toolchain
         uses: dtolnay/rust-toolchain@stable
         with:
           toolchain: ${{ matrix.rust }}
