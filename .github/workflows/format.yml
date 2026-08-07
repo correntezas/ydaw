@@ -53,5 +53,5 @@ jobs:
               issue_number: context.issue.number,
               owner: context.repo.owner,
               repo: context.repo.repo,
-              body: '🤖 **Auto-format applied** — code was reformatted with `rustfmt` and committed. This PR now passes formatting checks.'
+              body: '</> **auto-format applied** code was reformatted with `rustfmt` and committed.'
             });
