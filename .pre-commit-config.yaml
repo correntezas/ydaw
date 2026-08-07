@@ -1,0 +1,14 @@
+repos:
+  - repo: https://github.com/hustcer/vim-macros
+    rev: v0.0.1
+    hooks: []
+  # Rust formatting
+  - repo: https://github.com/ElGatoD/cargo-pre-commit
+    rev: v1.12.0
+    hooks:
+      - id: cargo-fmt
+        args: [fmt, --all, -- --check]
+      - id: cargo-clippy
+        args: [clippy, --all-targets, --all-features, -- -D warnings]
+      - id: cargo-test
+        args: [test, --all-features, --verbose]
